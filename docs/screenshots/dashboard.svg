@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f5f7fb"/>
+<rect x="0" y="0" width="1440" height="76" rx="0" fill="#ffffff"/>
+<line x1="0" y1="76" x2="1440" y2="76" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="36" cy="38" r="12" fill="#1e3a8a"/>
+<text x="58" y="44" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">Amberpoint</text>
+<rect x="268" y="22" width="118" height="32" rx="16" fill="#e4e7f1"/>
+<text x="280" y="44" fill="#1e3a8a" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Job title</text>
+<text x="410" y="44" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Account</text>
+<text x="540" y="44" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Reference</text>
+<text x="670" y="44" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Station</text>
+<text x="800" y="44" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="650" text-anchor="start">Supplier</text>
+<text x="1280" y="44" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="end">Singapore</text>
+<text x="40" y="130" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="34" font-weight="700" text-anchor="start">Distribution Extra</text>
+<text x="40" y="162" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="500" text-anchor="start">Singapore · SGD · GST 9%</text>
+<rect x="40" y="190" width="252" height="118" rx="18" fill="#ffffff" stroke="#e6eaf0" stroke-width="1"/>
+<text x="60" y="226" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">WORK IN MOTION</text>
+<text x="60" y="264" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">S$73,212</text>
+<text x="60" y="288" fill="#1e3a8a" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">+8%</text>
+<rect x="308" y="190" width="252" height="118" rx="18" fill="#ffffff" stroke="#e6eaf0" stroke-width="1"/>
+<text x="328" y="226" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">OPEN FILES</text>
+<text x="328" y="264" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">59</text>
+<text x="328" y="288" fill="#1e3a8a" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">today</text>
+<rect x="576" y="190" width="252" height="118" rx="18" fill="#ffffff" stroke="#e6eaf0" stroke-width="1"/>
+<text x="596" y="226" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">CREW ON SHIFT</text>
+<text x="596" y="264" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">15</text>
+<text x="596" y="288" fill="#1e3a8a" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Singapore</text>
+<rect x="844" y="190" width="252" height="118" rx="18" fill="#ffffff" stroke="#e6eaf0" stroke-width="1"/>
+<text x="864" y="226" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="650" text-anchor="start">GST 9%</text>
+<text x="864" y="264" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="650" text-anchor="start">35%</text>
+<text x="864" y="288" fill="#1e3a8a" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">SGD</text>
+<rect x="40" y="332" width="900" height="320" rx="22" fill="#ffffff" stroke="#e6eaf0" stroke-width="1"/>
+<text x="64" y="370" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Week of trade</text>
+<rect x="64.0" y="481.7894736842105" width="63.666666666666664" height="138.21052631578948" rx="6" fill="#6d7fb3"/>
+<rect x="135.66666666666666" y="547.7052631578947" width="63.666666666666664" height="72.29473684210527" rx="6" fill="#6d7fb3"/>
+<rect x="207.33333333333331" y="469.0315789473684" width="63.666666666666664" height="150.96842105263158" rx="6" fill="#6d7fb3"/>
+<rect x="279.0" y="534.9473684210526" width="63.666666666666664" height="85.05263157894737" rx="6" fill="#6d7fb3"/>
+<rect x="350.66666666666663" y="456.2736842105263" width="63.666666666666664" height="163.7263157894737" rx="6" fill="#6d7fb3"/>
+<rect x="422.33333333333326" y="522.1894736842105" width="63.666666666666664" height="97.81052631578947" rx="6" fill="#6d7fb3"/>
+<rect x="493.99999999999994" y="443.5157894736842" width="63.666666666666664" height="176.4842105263158" rx="6" fill="#6d7fb3"/>
+<rect x="565.6666666666666" y="509.4315789473684" width="63.666666666666664" height="110.56842105263159" rx="6" fill="#6d7fb3"/>
+<rect x="637.3333333333333" y="430.7578947368421" width="63.666666666666664" height="189.2421052631579" rx="6" fill="#6d7fb3"/>
+<rect x="708.9999999999999" y="496.6736842105263" width="63.666666666666664" height="123.32631578947368" rx="6" fill="#6d7fb3"/>
+<rect x="780.6666666666665" y="418.0" width="63.666666666666664" height="202.0" rx="6" fill="#6d7fb3"/>
+<rect x="852.3333333333333" y="483.9157894736842" width="63.666666666666664" height="136.0842105263158" rx="6" fill="#1e3a8a"/>
+<rect x="960" y="332" width="440" height="528" rx="22" fill="#ffffff" stroke="#e6eaf0" stroke-width="1"/>
+<text x="984" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Job title</text>
+<rect x="984" y="396" width="392" height="44" rx="10" fill="#ffffff"/>
+<circle cx="1006" cy="418" r="8" fill="#1e3a8a"/>
+<text x="1026" y="416" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Hana Park</text>
+<text x="1026" y="432" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Open · Singapore</text>
+<text x="1358" y="423" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">S$2,987</text>
+<rect x="984" y="448" width="392" height="44" rx="10" fill="#f5f7fb"/>
+<circle cx="1006" cy="470" r="8" fill="#c0c8de"/>
+<text x="1026" y="468" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Kenji Kim</text>
+<text x="1026" y="484" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Due · Singapore</text>
+<text x="1358" y="475" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">S$3,011</text>
+<rect x="984" y="500" width="392" height="44" rx="10" fill="#ffffff"/>
+<circle cx="1006" cy="522" r="8" fill="#c0c8de"/>
+<text x="1026" y="520" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Mei Park</text>
+<text x="1026" y="536" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Done · Singapore</text>
+<text x="1358" y="527" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">S$3,035</text>
+<rect x="984" y="552" width="392" height="44" rx="10" fill="#f5f7fb"/>
+<circle cx="1006" cy="574" r="8" fill="#c0c8de"/>
+<text x="1026" y="572" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Sora Kim</text>
+<text x="1026" y="588" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Held · Singapore</text>
+<text x="1358" y="579" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">S$3,059</text>
+<rect x="40" y="672" width="900" height="188" rx="22" fill="#ffffff" stroke="#e6eaf0" stroke-width="1"/>
+<text x="64" y="710" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Account</text>
+<rect x="64" y="736" width="190" height="88" rx="16" fill="#e4e7f1"/>
+<text x="80" y="778" fill="#1e3a8a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700" text-anchor="start">Open</text>
+<text x="236" y="778" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">15</text>
+<rect x="274" y="736" width="190" height="88" rx="16" fill="#e4e7f1"/>
+<text x="290" y="778" fill="#1e3a8a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700" text-anchor="start">Due</text>
+<text x="446" y="778" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">18</text>
+<rect x="484" y="736" width="190" height="88" rx="16" fill="#e4e7f1"/>
+<text x="500" y="778" fill="#1e3a8a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700" text-anchor="start">Done</text>
+<text x="656" y="778" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">3</text>
+<rect x="694" y="736" width="190" height="88" rx="16" fill="#e4e7f1"/>
+<text x="710" y="778" fill="#1e3a8a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700" text-anchor="start">Held</text>
+<text x="866" y="778" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" text-anchor="end">6</text>
+</svg>
